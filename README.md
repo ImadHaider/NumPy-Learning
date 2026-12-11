@@ -1,33 +1,83 @@
-# Student Performance Analysis (NumPy)
+# Student Performance Analysis Using NumPy
 
-This project explores a small student dataset using NumPy. Each row represents one student.
+## Project Overview
 
-## Dataset columns
+This project demonstrates how NumPy can be used to analyze student academic performance through numerical data processing and statistical analysis.
 
-| Column | Meaning |
+The project explores student attendance, assignment marks, midterm marks, final marks, and study hours to understand different aspects of academic performance.
+
+## Project Objectives
+
+- Analyze student academic performance using NumPy.
+- Calculate statistical measures.
+- Identify performance patterns and potential outliers.
+- Explore relationships between study hours, attendance, and academic marks.
+- Rank students based on weighted performance scores.
+
+## Dataset Information
+
+Each row represents one student.
+
+| Column | Description |
 |---|---|
 | 0 | Student ID |
 | 1 | Attendance (%) |
-| 2 | Assignment marks |
-| 3 | Midterm marks |
-| 4 | Final marks |
-| 5 | Study hours |
+| 2 | Assignment Marks |
+| 3 | Midterm Marks |
+| 4 | Final Marks |
+| 5 | Study Hours |
 
-## Concepts used
+## NumPy Concepts Used
 
-- Array creation, shape, dimensions, and indexing
+- Array creation, dimensions, and shape
+- Array indexing and slicing
 - Boolean filtering and combined conditions
 - Mean, median, standard deviation, and variance
-- Quartiles and IQR-based outlier checks
-- Correlation with `np.corrcoef`
-- Weighted scores with `np.dot`
-- Performance categories and ranking
+- Quartiles and IQR-based outlier detection
+- Correlation analysis using `np.corrcoef`
+- Weighted scores using `np.dot`
+- Performance categorization and ranking
 - Row-wise and column-wise aggregation
 
-## Run
+## Project Structure
+
+```text
+Student_Performance_Analysis/
+│
+├── student_performance_analysis.py
+├── numpy_project_original.ipynb
+└── README.md
+```
+
+## How to Run
+
+1. Make sure Python and NumPy are installed.
+2. Open the project folder in VS Code or your terminal.
+3. Run:
 
 ```bash
 python student_performance_analysis.py
 ```
 
-The original notebook supplied for this project is preserved as `numpy_project_original.ipynb`.
+## Learning Outcomes
+
+Through this project, I practiced applying NumPy concepts to a practical educational data analysis problem.
+
+## Future Improvements
+
+- Perform more detailed exploratory data analysis.
+- Create visualizations using Matplotlib.
+- Explore additional factors affecting student performance.
+- Experiment with machine learning models.
+
+## Author
+
+**Imad Haider**
+
+Computer Science Student | Aspiring Data Scientist
+
+[GitHub Profile](https://github.com/ImadHaider)
+
+---
+
+*Learning every day. Building step by step.*
