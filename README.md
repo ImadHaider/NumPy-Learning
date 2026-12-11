@@ -1,40 +1,33 @@
-# NumPy Learning
+# Student Performance Analysis (NumPy)
 
-A topic-wise NumPy learning repository containing 22 Python practice files, Roman Urdu revision notes, and a separate Student Performance Analysis project.
+This project explores a small student dataset using NumPy. Each row represents one student.
 
-## Repository structure
+## Dataset columns
 
-- `01`–`22`: topic-wise NumPy examples
-- `NUMPY_NOTES.md`: concise revision notes and practice questions
-- `Student_Performance_Analysis/`: cleaned project script, project README, and original notebook
+| Column | Meaning |
+|---|---|
+| 0 | Student ID |
+| 1 | Attendance (%) |
+| 2 | Assignment marks |
+| 3 | Midterm marks |
+| 4 | Final marks |
+| 5 | Study hours |
 
-## Requirements
+## Concepts used
 
-- Python 3
-- NumPy
+- Array creation, shape, dimensions, and indexing
+- Boolean filtering and combined conditions
+- Mean, median, standard deviation, and variance
+- Quartiles and IQR-based outlier checks
+- Correlation with `np.corrcoef`
+- Weighted scores with `np.dot`
+- Performance categories and ranking
+- Row-wise and column-wise aggregation
 
-Install NumPy:
+## Run
 
 ```bash
-python -m pip install numpy
+python student_performance_analysis.py
 ```
 
-Run an example:
-
-```bash
-python 19_numpy_random_functions.py
-```
-
-Run the project:
-
-```bash
-python Student_Performance_Analysis/student_performance_analysis.py
-```
-
-## Learning topics
-
-Introduction, arithmetic, user input, aggregation, broadcasting, copy/view, dimensions and dtypes, filtering, indexing, insert/delete, iteration, joining/splitting, matrix operations, axis aggregation, reshaping, common functions, random functions, unique/resize/shuffle, flatten/ravel, and a student performance project.
-
-## Note
-
-Random outputs will vary each time the random examples run. The original project notebook is retained alongside the cleaned Python script.
+The original notebook supplied for this project is preserved as `numpy_project_original.ipynb`.
